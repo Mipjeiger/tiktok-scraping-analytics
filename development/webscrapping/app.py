@@ -19,7 +19,7 @@ if not APIFY_API_TOKEN:
         "Pastikan file .env berisi: APIFY_API_TOKEN=apify_api_xxxxxxxxx"
     )
 
-ACTOR_ID = "GdWCkxBtKWOsKjdch"  # apify/tiktok-scraper
+ACTOR_ID = os.getenv("APIFY_ACTOR")  # apify/tiktok-scraper
 TARGET_VIDEOS = 10_000
 DELAY_SECONDS = 3
 
