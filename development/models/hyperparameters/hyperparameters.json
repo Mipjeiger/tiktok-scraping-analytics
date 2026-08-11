@@ -1,0 +1,22 @@
+{
+    "Random Forest": {
+        "n_estimators": 100,
+        "min_samples_split": 5,
+        "min_samples_leaf": 1,
+        "max_depth": null,
+        "bootstrap": false
+    },
+    "Gradient Boosting": {
+        "n_estimators": 200,
+        "min_samples_split": 10,
+        "min_samples_leaf": 2,
+        "max_depth": 7,
+        "learning_rate": 0.2
+    },
+    "Decision Tree": {
+        "min_samples_split": 5,
+        "min_samples_leaf": 2,
+        "max_features": null,
+        "max_depth": null
+    }
+}
