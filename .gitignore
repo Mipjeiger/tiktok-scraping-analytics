@@ -2,3 +2,4 @@
 **.DS_Store
 development/models/qwen-tiktok
 .env
+**__pycache__
