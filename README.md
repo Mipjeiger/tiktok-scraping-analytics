@@ -23,3 +23,5 @@ Tiktok analytics goals
             ↓
     STEP 5
     Evaluate viral prediction
+* Build Gradio for production experience -> Enchanched UI Apps
+* Deploy Gradio to HuggingFace
