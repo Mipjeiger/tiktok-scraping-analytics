@@ -6,10 +6,6 @@ BASE_DIR = Path(__file__).resolve().parent.parent.parent
 MODELS_DIR = BASE_DIR / "models" / "ML_models"
 LORA_DIR = BASE_DIR / "models" / "qwen-tiktok-fyp-lora"
 
-print(f"BASE_DIR: {BASE_DIR}")
-print(f"MODELS_DIR: {MODELS_DIR}")
-print(f"LORA_DIR: {LORA_DIR}")
-
 # Model configuration
 ML_MODELS = {
     "random_forest": MODELS_DIR / "random_forest_model.joblib",
